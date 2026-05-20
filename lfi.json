@@ -1,0 +1,16 @@
+{
+  "flags": "-iE",
+  "patterns": [
+    "file=", "document=", "folder=", "root=", "path=", "pg=",
+    "style=", "pdf=", "template=", "php_path=", "doc=", "page=",
+    "name=", "cat=", "dir=", "action=", "board=", "date=",
+    "detail=", "download=", "prefix=", "include=", "inc=",
+    "locate=", "show=", "site=", "type=", "view=", "content=",
+    "layout=", "mod=", "conf=", "url=", "load=", "read=",
+    "filename=", "filepath=", "resource=", "module=", "section=",
+    "require=", "import=", "source=", "tpl=", "tmpl=", "theme=",
+    "render=", "display=", "open=", "base=", "chapter=",
+    "current=", "lang=", "locale=", "menu=", "nav=", "part=",
+    "plugin=", "region=", "root=", "skin=", "step=", "sub="
+  ]
+}

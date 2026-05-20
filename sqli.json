@@ -1,0 +1,21 @@
+{
+  "flags": "-iE",
+  "patterns": [
+    "id=", "cid=", "pid=", "page=", "users=", "user=", "username=",
+    "email=", "pass=", "password=", "dir=", "reset=", "category=",
+    "class=", "file=", "news=", "item=", "lang=", "menu=", "ref=",
+    "select=", "report=", "role=", "update=", "query=", "name=",
+    "sort=", "where=", "search=", "params=", "process=", "row=",
+    "login=", "view=", "table=", "from=", "sel=", "results=",
+    "sleep=", "fetch=", "order=", "keyword=", "column=", "field=",
+    "delete=", "string=", "number=", "filter=", "title=", "time=",
+    "topic=", "thread=", "type=", "date=", "join=", "main=",
+    "nav=", "region=", "q=", "limit=", "offset=", "start=", "end=",
+    "count=", "total=", "category_id=", "product_id=", "article_id=",
+    "post_id=", "status=", "group_by=", "having=", "index=", "char=",
+    "order_by=", "format=", "col=", "output=", "mode=", "list=",
+    "flag=", "cond=", "condition=", "return=", "tag=", "set=",
+    "insert=", "into=", "values=", "union=", "select=", "drop=",
+    "truncate=", "exec=", "xp_=", "cast=", "convert="
+  ]
+}

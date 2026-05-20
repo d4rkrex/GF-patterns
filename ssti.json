@@ -1,0 +1,11 @@
+{
+  "flags": "-iE",
+  "patterns": [
+    "template=", "preview=", "id=", "view=", "activity=",
+    "name=", "content=", "redirect=", "layout=", "theme=",
+    "format=", "tpl=", "tmpl=", "render=", "subject=",
+    "body=", "message=", "title=", "text=", "output=",
+    "email=", "html=", "response=", "page=", "skin=",
+    "style=", "display=", "type=", "doc=", "report="
+  ]
+}

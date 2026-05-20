@@ -1,0 +1,25 @@
+{
+  "flags": "-HnriaE",
+  "patterns": [
+    "access_key", "access_token", "accessKey", "accessToken",
+    "api_key", "api_secret", "apikey", "app_id", "app_key",
+    "app_secret", "application_id", "auth_token", "authorization",
+    "bearer", "x-api-key", "x-auth-token", "x-access-token",
+    "client_secret", "connectionstring", "consumer_secret",
+    "credentials", "db_password", "db_server", "db_username",
+    "dbpasswd", "dbpassword", "dbuser", "django_password",
+    "encryption_key", "hmac_secret", "jwt_secret", "jwt_token",
+    "keyPassword", "mysql_password", "oauth_key", "oauth_token",
+    "oauth2_secret", "password", "postgres_password", "private",
+    "private_key", "redis_password", "root_password", "secret",
+    "secret_access_key", "secret_bearer", "secret_key",
+    "secret_token", "secretKey", "security_credentials",
+    "signing_key", "ssh2_auth_password", "sshkey", "storePassword",
+    "wordpress_password", "auth_key", "auth_secret",
+    "webhook_secret", "webhook_token", "integration_key",
+    "service_account_key", "refresh_token", "id_token",
+    "session_secret", "session_key", "cookie_secret",
+    "encryption_secret", "master_key", "admin_password",
+    "root_token", "vault_token"
+  ]
+}

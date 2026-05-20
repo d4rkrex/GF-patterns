@@ -1,0 +1,16 @@
+{
+  "flags": "-iE",
+  "patterns": [
+    "postMessage", "messageListener", "\\.innerHTML",
+    "document\\.write\\(", "document\\.cookie",
+    "location\\.href", "redirectUrl", "window\\.hash",
+    "eval\\(", "setTimeout\\(", "setInterval\\(",
+    "document\\.domain", "window\\.name", "location\\.hash",
+    "document\\.referrer", "\\.outerHTML",
+    "\\.insertAdjacentHTML\\(", "\\.createContextualFragment\\(",
+    "window\\.location", "location\\.assign\\(",
+    "location\\.replace\\(", "\\.src\\s*=",
+    "document\\.URL", "document\\.baseURI",
+    "\\.href\\s*=", "execScript\\(", "msSetImmediate\\("
+  ]
+}

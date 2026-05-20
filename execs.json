@@ -1,0 +1,16 @@
+{
+  "flags": "-HanriE",
+  "patterns": [
+    "(eval|run|exec|process|system|popen|spawn|dup2)",
+    "passthru\\(", "shell_exec\\(", "proc_open\\(",
+    "pcntl_exec\\(", "assert\\(", "preg_replace\\(.*/e",
+    "Runtime\\.exec\\(", "ProcessBuilder", "os\\.system\\(",
+    "subprocess\\.call\\(", "subprocess\\.Popen\\(",
+    "os\\.popen\\(", "commands\\.getoutput\\(",
+    "child_process\\.exec\\(", "child_process\\.spawn\\(",
+    "execSync\\(", "spawnSync\\(", "execFileSync\\(",
+    "Runtime\\.getRuntime\\(\\)\\.exec\\(",
+    "ProcessBuilder\\(\\)\\.start\\(",
+    "WScript\\.Shell", "Shell\\.Application"
+  ]
+}

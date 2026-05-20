@@ -1,0 +1,12 @@
+{
+  "flags": "-HnriE",
+  "patterns": [
+    "Access-Control-Allow",
+    "Access-Control-Allow-Origin",
+    "Access-Control-Allow-Credentials",
+    "Access-Control-Allow-Methods",
+    "Access-Control-Allow-Headers",
+    "Access-Control-Expose-Headers",
+    "Access-Control-Max-Age"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "flags": "-HnraiE",
+  "patterns": [
+    "Application-Trace", "Routing Error",
+    "DEBUG\"? ?[=:] ?True", "Caused by:", "stack trace:",
+    "Microsoft .NET Framework", "Traceback",
+    "[0-9]:in `", "WebApplicationException", "java\\.lang\\.",
+    "phpinfo", "swaggerUi", "on line [0-9]", "SQLSTATE",
+    "Fatal error:", "Warning: ", "Notice: ",
+    "Uncaught exception", "Exception in thread",
+    "NullPointerException", "ArrayIndexOutOfBounds",
+    "StackOverflowError", "RuntimeException",
+    "Internal Server Error", "500 Internal",
+    "DEBUG=True", "APP_DEBUG=true",
+    "laravel\\.log", "application\\.log",
+    "WEB-INF/web\\.xml", "\\?WSDL", "\\?wsdl",
+    "swagger\\.json", "openapi\\.json", "api-docs",
+    "actuator/env", "actuator/health", "actuator/info",
+    "__debug__", "django\\.core\\.exceptions",
+    "werkzeug\\.debug"
+  ]
+}

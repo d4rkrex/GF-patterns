@@ -1,0 +1,16 @@
+{
+  "flags": "-iE",
+  "patterns": [
+    "daemon=", "upload=", "dir=", "download=", "log=", "ip=",
+    "cli=", "cmd=", "exec=", "command=", "execute=", "ping=",
+    "query=", "jump=", "code=", "reg=", "do=", "func=",
+    "arg=", "option=", "load=", "process=", "step=", "read=",
+    "req=", "feature=", "exe=", "module=", "payload=",
+    "run=", "print=", "system=", "shell=", "bash=", "sh=",
+    "bin=", "os=", "eval=", "input=", "passthru=", "proc=",
+    "call=", "invoke=", "dispatch=", "popen=", "spawn=",
+    "fork=", "script=", "program=", "application=", "handler=",
+    "worker=", "job=", "task=", "action=", "method=",
+    "function=", "callback=", "hook=", "trigger=", "event="
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "flags": "-iE",
+  "patterns": [
+    "SQL syntax.*MySQL", "Warning.*mysql_", "valid MySQL result",
+    "MySqlClient\\.", "PostgreSQL.*ERROR", "Warning.*pg_",
+    "valid PostgreSQL result", "Npgsql\\.", "Driver.*SQL Server",
+    "OLE DB.*SQL Server", "SQL Server.*Driver", "Warning.*mssql_",
+    "Microsoft SQL Server", "Unclosed quotation mark",
+    "quoted string not properly terminated",
+    "You have an error in your SQL syntax",
+    "SQLSTATE", "ORA-[0-9]{4,}", "Oracle.*Driver", "Warning.*oci_",
+    "Warning.*ora_", "CLI Driver.*DB2", "DB2 SQL error",
+    "SQLite.*error", "SQLite3.*error", "SQLITE_ERROR",
+    "Syntax error.*sqlite", "Warning.*sqlite",
+    "Supplied argument is not a valid MySQL",
+    "Column count doesn", "mysql_fetch_array",
+    "on MySQL result index", "error in your SQL",
+    "com\\.mysql\\.jdbc", "org\\.hibernate",
+    "Zend_Db_(Adapter|Statement)", "PSQLException",
+    "System\\.Data\\.SqlClient", "ADODB\\.Field error",
+    "WRN: empty result"
+  ]
+}

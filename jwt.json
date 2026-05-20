@@ -1,0 +1,12 @@
+{
+  "flags": "-HanriE",
+  "patterns": [
+    "(jwt|jks|jwk|jku)",
+    "eyJ[A-Za-z0-9_-]+\\.eyJ[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+",
+    "Bearer [A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+",
+    "authorization.*bearer",
+    "x-auth-token",
+    "x-jwt-token",
+    "x-access-token"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "flags": "-iE",
+  "patterns": [
+    "id=", "uid=", "file=", "gid=", "user=", "account=",
+    "number=", "order=", "no=", "doc=", "key=", "email=",
+    "group=", "profile=", "edit=", "report=", "user_id=",
+    "account_id=", "customer_id=", "member_id=", "object_id=",
+    "resource_id=", "invoice_id=", "ticket_id=", "token=",
+    "hash=", "uuid=", "guid=", "ref=", "reference=",
+    "transaction_id=", "payment_id=", "booking_id=",
+    "reservation_id=", "session=", "owner=", "creator=",
+    "author_id=", "post_id=", "comment_id=", "message_id=",
+    "thread_id=", "project_id=", "task_id=", "record=",
+    "item_id=", "product_id=", "category_id=", "pid="
+  ]
+}

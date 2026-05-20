@@ -1,0 +1,22 @@
+{
+  "flags": "-HnriE",
+  "patterns": [
+    "location(\\.href)?( ?=|\\.replace)",
+    "eval\\(",
+    "(setTimeout|setInterval)\\([\\\"']",
+    "new Function\\([\\\"']",
+    "document\\.write\\(",
+    "\\.innerHTML\\s*=",
+    "\\.outerHTML\\s*=",
+    "\\.insertAdjacentHTML\\(",
+    "\\.createContextualFragment\\(",
+    "execScript\\(",
+    "window\\.location\\s*=",
+    "location\\.assign\\(",
+    "location\\.replace\\(",
+    "document\\.domain\\s*=",
+    "jquery\\.parseHTML\\(",
+    "\\$\\(\\.html\\(",
+    "dangerouslySetInnerHTML"
+  ]
+}

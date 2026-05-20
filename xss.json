@@ -1,0 +1,18 @@
+{
+  "flags": "-iE",
+  "patterns": [
+    "q=", "s=", "search=", "lang=", "keyword=", "query=", "page=",
+    "keywords=", "year=", "view=", "email=", "type=", "name=", "p=",
+    "callback=", "jsonp=", "api_key=", "api=", "emailto=", "token=",
+    "username=", "csrf_token=", "unsubscribe_token=", "id=", "item=",
+    "page_id=", "month=", "list_type=", "url=", "terms=", "categoryid=",
+    "key=", "l=", "begindate=", "enddate=", "input=", "text=",
+    "message=", "comment=", "title=", "description=", "body=", "data=",
+    "param=", "value=", "src=", "href=", "action=", "redirect=",
+    "next=", "return_url=", "content=", "subject=", "output=",
+    "format=", "filter=", "error=", "msg=", "notice=", "ref=",
+    "returnUrl=", "back=", "from=", "to=", "tag=", "category=",
+    "preview=", "template=", "theme=", "color=", "size=", "width=",
+    "height=", "caption=", "label=", "placeholder=", "default="
+  ]
+}

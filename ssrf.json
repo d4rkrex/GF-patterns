@@ -1,0 +1,22 @@
+{
+  "flags": "-iE",
+  "patterns": [
+    "access=", "admin=", "dbg=", "debug=", "edit=", "grant=",
+    "test=", "alter=", "clone=", "create=", "delete=", "disable=",
+    "enable=", "exec=", "execute=", "load=", "make=", "modify=",
+    "rename=", "reset=", "shell=", "toggle=", "adm=", "root=",
+    "cfg=", "dest=", "redirect=", "uri=", "path=", "continue=",
+    "url=", "window=", "next=", "data=", "reference=", "site=",
+    "html=", "val=", "validate=", "domain=", "callback=",
+    "return=", "page=", "feed=", "host=", "port=", "to=",
+    "out=", "view=", "dir=", "show=", "navigation=", "open=",
+    "file=", "document=", "folder=", "pg=", "php_path=",
+    "style=", "doc=", "img=", "filename=", "endpoint=",
+    "target=", "api=", "server=", "ip=", "fetch=", "proxy=",
+    "link=", "src=", "resource=", "service=", "backend=",
+    "internal=", "webhook=", "notify=", "ping=", "scan=",
+    "download=", "upload=", "retrieve=", "origin=", "from=",
+    "image=", "picture=", "avatar=", "logo=", "media=",
+    "thumb=", "preview=", "embed=", "remote=", "external="
+  ]
+}
